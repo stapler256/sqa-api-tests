@@ -68,7 +68,7 @@ def test_get_user_has_valid_email(call):
 def test_post_author_exists(call):
     r, secs = call("GET", "/posts/1")
 
-    assert r.status_code == 500
+    assert r.status_code == 200
     assert secs < MAX_SECONDS
 
     post = r.json()
